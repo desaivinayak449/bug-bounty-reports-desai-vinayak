@@ -1,0 +1,97 @@
+[ * ] Fingerprints found; checking integrity with an upstream
+[ * ] Loaded 69 targets
+[ * ] Loaded 76 fingerprints
+[ No ] HTTPS by default (--https)
+[ 10 ] Concurrent requests (--concurrency)
+[ No ] Check target only if SSL is valid (--verify_ssl)
+[ 10 ] HTTP request timeout (in seconds) (--timeout)
+[ No ] Show only potentially vulnerable subdomains (--hide_fails)
+[ [31mNOT VULNERABLE[0m ]  -  https://api.admin.isolation-beta.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  http://cloud.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://config.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://cloudview.corp.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  http://dev.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://esxi.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://admin-ea.private.zscaler.com
+-----------------
+[ [32mVULNERABLE[0m ]  -  https://32290571.isolation.zscaler.com  [ Uptimerobot ]
+[ [34mDISCUSSION[0m ]  -  [Issue #45](https://github.com/EdOverflow/can-i-take-over-xyz/issues/45)
+[ [34mDOCUMENTATION[0m ]  -  [Uptimerobot-Sub-takeover](https://exploit.linuxsec.org/uptimerobot-com-custom-domain-subdomain-takeover/)
+-----------------
+[ [31mNOT VULNERABLE[0m ]  -  https://admin.isolation.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://dist.private.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://connector.private.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://dnf.private.zscaler.com
+-----------------
+[ [32mVULNERABLE[0m ]  -  https://329b0589.isolation.zscaler.com  [ Uptimerobot ]
+[ [34mDISCUSSION[0m ]  -  [Issue #45](https://github.com/EdOverflow/can-i-take-over-xyz/issues/45)
+[ [34mDOCUMENTATION[0m ]  -  [Uptimerobot-Sub-takeover](https://exploit.linuxsec.org/uptimerobot-com-custom-domain-subdomain-takeover/)
+-----------------
+[ [31mNOT VULNERABLE[0m ]  -  https://dms.admin.isolation-beta.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://helpdesk.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://logout.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://exchange.zscaler.com
+-----------------
+[ [32mVULNERABLE[0m ]  -  https://help-dev.webdev.zscaler.com  [ Acquia ]
+[ [34mDISCUSSION[0m ]  -  [Issue #103](https://github.com/EdOverflow/can-i-take-over-xyz/issues/103)
+[ [34mDOCUMENTATION[0m ]  -  
+-----------------
+[ [31mNOT VULNERABLE[0m ]  -  http://community.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://logs.zcc.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://ned.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://filecheck.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  http://customersupport.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://gitlab.corp.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  http://jenkins-prod.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://hello.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://logs.alpha.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://info.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  http://indian-origin-cxosummit.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://research.zscaler.com
+-----------------
+[ [32mVULNERABLE[0m ]  -  https://observability2-ingest.zscaler.com  [ Cargo Collective ]
+[ [34mDISCUSSION[0m ]  -  [Issue #152](https://github.com/EdOverflow/can-i-take-over-xyz/issues/152)
+[ [34mDOCUMENTATION[0m ]  -  [Cargo Support Page](https://support.2.cargocollective.com/Using-a-Third-Party-Domain)
+-----------------
+-----------------
+[ [32mVULNERABLE[0m ]  -  https://observability-controlplane-ingest.zscaler.com  [ Cargo Collective ]
+[ [34mDISCUSSION[0m ]  -  [Issue #152](https://github.com/EdOverflow/can-i-take-over-xyz/issues/152)
+[ [34mDOCUMENTATION[0m ]  -  [Cargo Support Page](https://support.2.cargocollective.com/Using-a-Third-Party-Domain)
+-----------------
+[ [31mNOT VULNERABLE[0m ]  -  https://proxy.ned.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://kickstart.et.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  http://sensu-dist.et.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://sherlock.et.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://pdc.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  http://pages.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://sla.et.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://scrapbook.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://shift.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://scim3.private.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://success.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://trust.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://vpn2.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://oktopost.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  http://uvm.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://support.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://training.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://webmin.corp.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://webmin.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://sitereview.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://userdb-api3.private.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  http://trust.private.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://wordpress.corp.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://www.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://za.private.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://yum.private.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://the-exchange.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://www.revolutionaries.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://zia-inventory.ops.et.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://zapi.sjc4.c2c.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  http://staging.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://zenithlive.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://zulu.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  https://zap.zscaler.com
+[ [31mNOT VULNERABLE[0m ]  -  http://zpa-map.et.zscaler.com
+[ [31mHTTP ERROR[0m ]  -  https://owa.zscaler.com
+[ [31mHTTP ERROR[0m ]  -  https://owa.corp.zscaler.com

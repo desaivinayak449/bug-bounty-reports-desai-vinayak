@@ -1,0 +1,12 @@
+[swagger-api] [http] [info] https://logs.alpha.zscaler.com/swagger-ui/swagger-ui.js [paths="/swagger-ui/swagger-ui.js"]
+[swagger-api] [http] [info] https://logs.zcc.zscaler.com/swagger-ui/swagger-ui.js [paths="/swagger-ui/swagger-ui.js"]
+[azure-domain-tenant] [http] [info] https://login.microsoftonline.com:443/support.zscaler.com/v2.0/.well-known/openid-configuration ["76c01e8e-2c1b-4fea-8bb8-52f80e1fec56"]
+[salesforce-aura] [http] [info] https://community.zscaler.com/aura
+[salesforce-aura] [http] [info] https://community.zscaler.com/s/sfsites/aura
+[salesforce-community-misconfig] [http] [medium] https://community.zscaler.com/s/sfsites/aura
+[salesforce-aura] [http] [info] https://community.zscaler.com/sfsites/aura
+[salesforce-aura] [http] [info] https://customersupport.zscaler.com/aura
+[exposed-file-upload-form] [http] [info] https://filecheck.zscaler.com
+[jwt-token] [http] [unknown] https://www.zscaler.com ["eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiZjI0MGM5YjYtYjgxZC00YmU2LTgwNzktYWMwNjEwMzU2NWMxIiwiYWNjb3VudF9pZCI6IjYyODNmZTJiZTQwZTNkMGZmZTk2ZGUyMSIsImRlcGxveV9pZCI6IjY5MDUwMDJhM2I0MzdhMDAwODQ3MGM3MiIsImlzcyI6Im5ldGxpZnkifQ.CI71phkhJtV-7wZ1OvH7j22BOZht1aKrAL9C4aqTso4"]
+[keycloak-openid-config] [http] [info] https://community.zscaler.com/.well-known/openid-configuration
+[keycloak-openid-config] [http] [info] https://customersupport.zscaler.com/.well-known/openid-configuration
